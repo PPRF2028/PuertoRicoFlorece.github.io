@@ -318,10 +318,9 @@ footer{background:#210b4b;color:#fff;padding:38px 25px;text-align:center}.footlo
   <h2>Los 78 Municipios de Puerto Rico</h2>
   <p>Portal dedicado a los 78 municipios de Puerto Rico, con información sobre proyectos, necesidades, prioridades, desarrollo económico, infraestructura y participación ciudadana de cada comunidad.</p>
   <a href="#municipios-lista">Explorar los 78 municipios →</a>
-</article><section id="municipios-lista">
-  <h2>Los 78 Municipios de Puerto Rico</h2>
-  <p>Seleccione un municipio para conocer sus proyectos, necesidades, prioridades y oportunidades de desarrollo.</p>
-</section><section id="municipios-lista">
+</article>
+
+<section id="municipios-lista">
   <h2>Los 78 Municipios de Puerto Rico</h2>
   <p>Seleccione un municipio para conocer sus proyectos, necesidades, prioridades y oportunidades de desarrollo.</p>
 
@@ -4027,20 +4026,21 @@ footer{background:#210b4b;color:#fff;padding:38px 25px;text-align:center}.footlo
     <h3>PROGRAMA NACIONAL DE CAMPAÑA: ORGANIZACIÓN ELECTORAL Y MOVILIZACIÓN CIUDADANA</h3>
     <p>Documento dedicado a la organización electoral y la movilización ciudadana en el marco del programa nacional de campaña.</p>
     <a href="documentos/PROGRAMA%20NACIONAL%20DE%20CAMPA%C3%91A%20ORGANIZACI%C3%93N%20ELECTORAL%20Y%20MOVILIZACI%C3%93N%20CIUDADANA.pdf"
-       target="_blank"
-      rel="noopener noreferrer"
-        Leer documento completo (PDF)
-    </a>
+   target="_blank"
+   rel="noopener noreferrer">
+    Leer documento completo (PDF)
+</a>
+        
 </article>
 
     <article class="card">
     <h3>POLÍTICA SOCIAL, CULTURA, DEPORTES, TURISMO, MEDIO AMBIENTE Y CALIDAD DE VIDA DEL PUEBLO</h3>
     <p>Documento dedicado a la política social, la cultura, los deportes, el turismo, el medio ambiente y la calidad de vida en Puerto Rico.</p>
     <a href="documentos/POL%C3%8DTICA%20SOCIAL%2C%20CULTURA%2C%20DEPORTES%2C%20TURISMO%2C%20MEDIO%20AMBIENTE%20Y%20CALIDAD%20DE%20VIDA%20DEL%20PUEBLO.pdf"
-       target="_blank"
-      rel="noopener noreferrer"
-        Leer documento completo (PDF)
-    </a>
+   target="_blank"
+   rel="noopener noreferrer">
+    Leer documento completo (PDF)
+</a>
 </article>
 
     <article class="card">
@@ -4267,11 +4267,12 @@ footer{background:#210b4b;color:#fff;padding:38px 25px;text-align:center}.footlo
     <article class="card">
     <h3>Manual Administrativo y Procedimientos Operacionales</h3>
     <p>Manual institucional sobre la administración, los procedimientos y las operaciones del Partido Puerto Rico Florece.</p>
-    <a href="documentos/MANUAL%20ADMINISTRATIVO%20Y%20PROCEDIMIENTOS%20OPERACIONALES.pdf"
-       target="_blank"
-       rel="noopener noreferrer"
-        Leer documento completo (PDF)
-    </a>
+   <a href="documentos/MANUAL%20ADMINISTRATIVO%20Y%20PROCEDIMIENTOS%20OPERACIONALES.pdf"
+   target="_blank"
+   rel="noopener noreferrer">
+    Leer documento completo (PDF)
+</a>
+        
 </article>
 
     <article class="card">
@@ -4309,20 +4310,18 @@ footer{background:#210b4b;color:#fff;padding:38px 25px;text-align:center}.footlo
 
 <article class="card">
     <h3>Reglamentos y Normas</h3>
-  
+
     <p>
         Compilación de reglamentos y normas para apoyar la organización,
         el funcionamiento y el cumplimiento de las disposiciones
         institucionales del Partido Puerto Rico Florece.
     </p>
-  
-   <a href="https://pprf2028.github.io/PuertoRicoFlorece.github.io/documentos/Reglamentos%20y%20Normas.pdf" target="_blank">
-  Leer documento completo (PDF)
-</a>
-   target="_blank"
-   rel="noopener noreferrer">
-    Leer documento completo (PDF)
-</a>
+
+    <a href="documentos/Reglamentos%20y%20Normas.pdf"
+       target="_blank"
+       rel="noopener noreferrer">
+        Leer documento completo (PDF)
+    </a>
 </article>
     
 <article class="card">
@@ -5757,11 +5756,12 @@ footer{background:#210b4b;color:#fff;padding:38px 25px;text-align:center}.footlo
       
        </div>
 
-    </div>
+   </div>
   </div>
 </div>
 
- .escudo-municipal {
+<style>
+.escudo-municipal {
   text-align: center;
   margin: 0 auto 20px;
 }
@@ -5771,16 +5771,16 @@ footer{background:#210b4b;color:#fff;padding:38px 25px;text-align:center}.footlo
   max-width: 100%;
   height: auto;
   display: inline-block;
-}       
-      
+}
+</style>
+
 <script>
-    
+
 function mostrarMunicipio(municipio) {
 
   if (municipio === "Adjuntas") {
     document.getElementById("ficha-municipio").style.display = "block";
   }
-    
 
 
   if (municipio === "Aguada"){
@@ -12237,11 +12237,11 @@ document.addEventListener("DOMContentLoaded", function () {
         if (/cultura|deporte|turismo|borinqueña|poema|himno/.test(t))
             return "Cultura";
 
+               if (/manual|reglamento|ética|comunicación|procedimiento|normas/.test(t))
+            return "Manuales";
+
         if (/organización|estructura/.test(t))
             return "Organización";
-
-        if (/manual|reglamento|organización|estructura|ética|comunicación/.test(t))
-            return "Manuales";
 
         if (/partido|constitución|presidencial|gobierno|administración|reforma/.test(t))
             return "Gobierno";
